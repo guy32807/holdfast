@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "holdfast": {
+      "type": "http",
+      "url": "http://localhost:3700/api/mcp",
+      "headers": { "Authorization": "Bearer ${HOLDFAST_PASS}" }
+    }
+  }
+}

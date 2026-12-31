@@ -1,0 +1,28 @@
+# The app on a real PostgreSQL server:  docker compose up --build   ->  http://localhost:3700
+services:
+  db:
+    image: postgres:17-alpine
+    environment: { POSTGRES_PASSWORD: local-only, POSTGRES_DB: holdfast }
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U postgres -d holdfast"], interval: 2s, retries: 20 }
+  migrate:
+    build: .
+    command: ["node", "scripts/migrate.ts"]
+    environment: &app
+      DATABASE_URL: postgres://postgres:local-only@db:5432/holdfast
+      APP_SECRET: only-for-your-own-machine-0123456789
+      CRON_SECRET: only-for-your-own-machine
+      INSECURE_COOKIE: "yes" # there is no HTTPS on localhost
+    depends_on: { db: { condition: service_healthy } }
+  app:
+    build: .
+    environment: *app
+    read_only: true # as on AWS
+    ports: ["127.0.0.1:3700:3000"]
+    depends_on: { migrate: { condition: service_completed_successfully } }
+  clock:
+    build: .
+    healthcheck: { disable: true } # the one in the image asks the web server
+    read_only: true
+    command: ["node", "scripts/clock.ts", "http://app:3000"]
+    environment: *app
+    depends_on: { app: { condition: service_healthy } }

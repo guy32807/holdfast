@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
+  "files": { "includes": ["**", "!evals/results", "!next-env.d.ts"] },
+  "formatter": { "enabled": true, "indentStyle": "space", "lineWidth": 140 },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended",
+      "a11y": { "useButtonType": "off", "noSvgWithoutTitle": "off" },
+      "suspicious": { "noArrayIndexKey": "off" },
+      "style": { "noDescendingSpecificity": "off" }
+    }
+  }
+}

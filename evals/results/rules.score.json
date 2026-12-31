@@ -1,0 +1,124 @@
+{
+  "reader": "rules",
+  "cases": 36,
+  "ready": 24,
+  "failed": 0,
+  "total": {
+    "right": 115,
+    "wrong": 10,
+    "missed": 35
+  },
+  "fields": {
+    "date": {
+      "right": 22,
+      "wrong": 2,
+      "missed": 6
+    },
+    "days": {
+      "right": 0,
+      "wrong": 0,
+      "missed": 1
+    },
+    "dayPart": {
+      "right": 13,
+      "wrong": 2,
+      "missed": 4
+    },
+    "guests": {
+      "right": 20,
+      "wrong": 1,
+      "missed": 10
+    },
+    "layout": {
+      "right": 13,
+      "wrong": 0,
+      "missed": 4
+    },
+    "city": {
+      "right": 27,
+      "wrong": 1,
+      "missed": 4
+    },
+    "budget": {
+      "right": 5,
+      "wrong": 1,
+      "missed": 1
+    },
+    "needs": {
+      "right": 15,
+      "wrong": 3,
+      "missed": 5
+    }
+  },
+  "kinds": {
+    "plain": {
+      "cases": 9,
+      "ready": 9
+    },
+    "indirect": {
+      "cases": 9,
+      "ready": 0
+    },
+    "gaps": {
+      "cases": 8,
+      "ready": 8
+    },
+    "traps": {
+      "cases": 10,
+      "ready": 7
+    }
+  },
+  "medianMs": 0,
+  "mistakes": [
+    "i1 date: missed",
+    "i1 dayPart: missed",
+    "i1 guests: missed",
+    "i1 needs: [\"catering\"], not null",
+    "i2 date: missed",
+    "i2 guests: missed",
+    "i2 layout: missed",
+    "i2 city: missed",
+    "i2 needs: missed",
+    "i3 date: \"2027-02-23\", not \"2027-02-22\"",
+    "i3 days: missed",
+    "i3 guests: missed",
+    "i3 layout: missed",
+    "i3 city: missed",
+    "i3 needs: missed",
+    "i4 date: missed",
+    "i4 dayPart: missed",
+    "i4 guests: missed",
+    "i4 layout: missed",
+    "i4 needs: missed",
+    "i5 dayPart: missed",
+    "i5 guests: missed",
+    "i5 needs: missed",
+    "i6 dayPart: missed",
+    "i6 guests: missed",
+    "i6 needs: missed",
+    "i7 date: missed",
+    "i7 guests: missed",
+    "i7 city: missed",
+    "i7 budget: missed",
+    "i8 guests: missed",
+    "i8 needs: [\"catering\"], not [\"streaming\"]",
+    "i9 date: missed",
+    "i9 guests: missed",
+    "i9 layout: missed",
+    "i9 city: missed",
+    "t1 guests: missed",
+    "t1 city: \"Chicago\", not \"London\"",
+    "t2 date: missed",
+    "t2 guests: 90, not 130",
+    "t3 needs: [\"catering\",\"streaming\"], not null",
+    "t5 date: \"2027-01-15\", not \"2027-02-25\"",
+    "t6 budget: 30000, not 18000",
+    "t7 dayPart: \"evening\", not \"morning\"",
+    "t8 dayPart: \"full_day\", not \"evening\""
+  ],
+  "withoutCheck": {
+    "right": 115,
+    "wrong": 12,
+    "missed": 33
+  }
+}

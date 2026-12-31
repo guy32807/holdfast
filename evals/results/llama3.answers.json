@@ -1,0 +1,1556 @@
+[
+ {
+  "id": "p1",
+  "raw": {
+   "date": {
+    "value": "2027-03-11",
+    "quote": "on March 11, 2027"
+   },
+   "days": {
+    "value": 1,
+    "quote": "full day"
+   },
+   "dayPart": {
+    "value": "full_day",
+    "quote": "full day"
+   },
+   "guests": {
+    "value": 45,
+    "quote": "for 45 people"
+   },
+   "layout": {
+    "value": "theatre",
+    "quote": "theatre style"
+   },
+   "city": {
+    "value": "New York",
+    "quote": "in New York"
+   },
+   "budget": {
+    "value": 9000,
+    "quote": "Budget $9,000"
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": "with lunch"
+    },
+    {
+     "value": "streaming",
+     "quote": ""
+    },
+    {
+     "value": "step_free",
+     "quote": ""
+    },
+    {
+     "value": "breakout",
+     "quote": ""
+    },
+    {
+     "value": "daylight",
+     "quote": ""
+    }
+   ]
+  },
+  "ms": 6374
+ },
+ {
+  "id": "p2",
+  "raw": {
+   "date": {
+    "value": "2027-04-20",
+    "quote": "Two-day workshop in London starting 20 April"
+   },
+   "days": {
+    "value": 2,
+    "quote": "Two-day workshop"
+   },
+   "dayPart": {
+    "value": "full_day",
+    "quote": ""
+   },
+   "guests": {
+    "value": 36,
+    "quote": "36 delegates"
+   },
+   "layout": {
+    "value": "cabaret",
+    "quote": "36 delegates at round tables"
+   },
+   "city": {
+    "value": "London",
+    "quote": "Two-day workshop in London"
+   },
+   "budget": {
+    "value": 0,
+    "quote": ""
+   },
+   "needs": [
+    {
+     "value": "breakout",
+     "quote": "breakout rooms"
+    },
+    {
+     "value": "daylight",
+     "quote": "daylight please"
+    }
+   ]
+  },
+  "ms": 5394
+ },
+ {
+  "id": "p3",
+  "raw": {
+   "date": {
+    "value": "2027-05-06",
+    "quote": "Evening reception in Chicago on May 6"
+   },
+   "days": {
+    "value": 1,
+    "quote": "for 150 guests"
+   },
+   "dayPart": {
+    "value": "evening",
+    "quote": "evening reception"
+   },
+   "guests": {
+    "value": 150,
+    "quote": "for 150 guests"
+   },
+   "layout": {
+    "value": "standing",
+    "quote": "standing"
+   },
+   "city": {
+    "value": "Chicago",
+    "quote": "in Chicago"
+   },
+   "budget": {
+    "value": 20000,
+    "quote": "$20,000"
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": "drinks and canapes"
+    },
+    {
+     "value": "streaming",
+     "quote": ""
+    },
+    {
+     "value": "step_free",
+     "quote": ""
+    },
+    {
+     "value": "breakout",
+     "quote": ""
+    },
+    {
+     "value": "daylight",
+     "quote": ""
+    }
+   ]
+  },
+  "ms": 6496
+ },
+ {
+  "id": "p4",
+  "raw": {
+   "date": {
+    "value": "2027-06-15",
+    "quote": "Please quote for 200 attendees, New York, 2027-06-15, full day, lecture style, live stream needed."
+   },
+   "days": {
+    "value": 1,
+    "quote": "full day"
+   },
+   "dayPart": {
+    "value": "full_day",
+    "quote": "full day, lecture style"
+   },
+   "guests": {
+    "value": 200,
+    "quote": "Please quote for 200 attendees"
+   },
+   "layout": {
+    "value": "theatre",
+    "quote": "lecture style"
+   },
+   "city": {
+    "value": "New York",
+    "quote": "New York"
+   },
+   "budget": {
+    "value": 0,
+    "quote": ""
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": ""
+    },
+    {
+     "value": "streaming",
+     "quote": "live stream needed"
+    }
+   ]
+  },
+  "ms": 6353
+ },
+ {
+  "id": "p5",
+  "raw": {
+   "date": {
+    "value": "2023-03-03",
+    "quote": "on the morning of 3 March"
+   },
+   "days": {
+    "value": 1,
+    "quote": ""
+   },
+   "dayPart": {
+    "value": "morning",
+    "quote": "for 25 people. Step-free access is required."
+   },
+   "guests": {
+    "value": 25,
+    "quote": "for 25 people."
+   },
+   "layout": {
+    "value": "standing",
+    "quote": ""
+   },
+   "city": {
+    "value": "London",
+    "quote": "Looking for a room in London"
+   },
+   "budget": {
+    "value": 0,
+    "quote": ""
+   },
+   "needs": [
+    {
+     "value": "step_free",
+     "quote": "Step-free access is required."
+    },
+    {
+     "value": "catering",
+     "quote": ""
+    },
+    {
+     "value": "streaming",
+     "quote": ""
+    },
+    {
+     "value": "breakout",
+     "quote": ""
+    },
+    {
+     "value": "daylight",
+     "quote": ""
+    }
+   ]
+  },
+  "ms": 6633
+ },
+ {
+  "id": "p6",
+  "raw": {
+   "date": {
+    "value": "2027-09-14",
+    "quote": "14 September 2027"
+   },
+   "days": {
+    "value": 1,
+    "quote": ""
+   },
+   "dayPart": {
+    "value": "afternoon",
+    "quote": "afternoon seminar"
+   },
+   "guests": {
+    "value": 60,
+    "quote": "60 participants"
+   },
+   "layout": {
+    "value": "theatre",
+    "quote": "theatre layout"
+   },
+   "city": {
+    "value": "Chicago",
+    "quote": "Chicago"
+   },
+   "budget": {
+    "value": 5000,
+    "quote": "budget $5k"
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": ""
+    },
+    {
+     "value": "streaming",
+     "quote": ""
+    },
+    {
+     "value": "step_free",
+     "quote": ""
+    },
+    {
+     "value": "breakout",
+     "quote": ""
+    },
+    {
+     "value": "daylight",
+     "quote": ""
+    }
+   ]
+  },
+  "ms": 6544
+ },
+ {
+  "id": "p7",
+  "raw": {
+   "date": {
+    "value": "2027-10-21",
+    "quote": "Our annual meeting is on October 21st"
+   },
+   "days": {
+    "value": 1,
+    "quote": "all day"
+   },
+   "dayPart": {
+    "value": "full_day",
+    "quote": "all day"
+   },
+   "guests": {
+    "value": 1100,
+    "quote": "1,100 guests"
+   },
+   "layout": {
+    "value": "standing",
+    "quote": "null"
+   },
+   "city": {
+    "value": "New York",
+    "quote": "Manhattan"
+   },
+   "budget": {
+    "value": 0,
+    "quote": "null"
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": "with breakfast and lunch"
+    },
+    {
+     "value": "streaming",
+     "quote": "null"
+    },
+    {
+     "value": "step_free",
+     "quote": "null"
+    },
+    {
+     "value": "breakout",
+     "quote": "null"
+    },
+    {
+     "value": "daylight",
+     "quote": "null"
+    }
+   ]
+  },
+  "ms": 6979
+ },
+ {
+  "id": "p8",
+  "raw": {
+   "date": {
+    "value": "2027-06-08",
+    "quote": "3 day training in London from 8 June"
+   },
+   "days": {
+    "value": 3,
+    "quote": "3 day training"
+   },
+   "dayPart": {
+    "value": "full_day",
+    "quote": ""
+   },
+   "guests": {
+    "value": 18,
+    "quote": "18 people"
+   },
+   "layout": {
+    "value": "cabaret",
+    "quote": "cabaret"
+   },
+   "city": {
+    "value": "London",
+    "quote": "London"
+   },
+   "budget": {
+    "value": 7500,
+    "quote": "£7,500 in total"
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": "lunch"
+    },
+    {
+     "value": "daylight",
+     "quote": "natural light"
+    }
+   ]
+  },
+  "ms": 5491
+ },
+ {
+  "id": "p9",
+  "raw": {
+   "date": {
+    "value": "2027-11-18",
+    "quote": "evening of November 18"
+   },
+   "days": {
+    "value": 1,
+    "quote": ""
+   },
+   "dayPart": {
+    "value": "evening",
+    "quote": "evening of November 18"
+   },
+   "guests": {
+    "value": 80,
+    "quote": "for 80 people"
+   },
+   "layout": {
+    "value": "standing",
+    "quote": ""
+   },
+   "city": {
+    "value": "New York",
+    "quote": "New York"
+   },
+   "budget": {
+    "value": 0,
+    "quote": ""
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": ""
+    },
+    {
+     "value": "step_free",
+     "quote": "Wheelchair access please"
+    }
+   ]
+  },
+  "ms": 4775
+ },
+ {
+  "id": "i1",
+  "raw": {
+   "date": {
+    "value": "2023-03-09",
+    "quote": "the second Thursday of March"
+   },
+   "days": {
+    "value": 1,
+    "quote": "There will be a dozen of us"
+   },
+   "dayPart": {
+    "value": "morning",
+    "quote": "from nine until lunch"
+   },
+   "guests": {
+    "value": 12,
+    "quote": "a dozen of us"
+   },
+   "layout": {
+    "value": "standing",
+    "quote": ""
+   },
+   "city": {
+    "value": "London",
+    "quote": "City of London"
+   },
+   "budget": {
+    "value": 0,
+    "quote": ""
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": ""
+    },
+    {
+     "value": "daylight",
+     "quote": ""
+    }
+   ]
+  },
+  "ms": 5252
+ },
+ {
+  "id": "i2",
+  "raw": {
+   "date": {
+    "value": "2027-01-11",
+    "quote": "a week from today"
+   },
+   "days": {
+    "value": 7,
+    "quote": "a week from today"
+   },
+   "dayPart": {
+    "value": "full_day",
+    "quote": "no quote, assuming full day"
+   },
+   "guests": {
+    "value": 50,
+    "quote": "Around fifty"
+   },
+   "layout": {
+    "value": "theatre",
+    "quote": "chairs in a row facing a stage"
+   },
+   "city": {
+    "value": "New York",
+    "quote": "Brooklyn (part of New York)"
+   },
+   "budget": {
+    "value": 0,
+    "quote": "no quote, assuming no budget specified"
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": "pizza"
+    }
+   ]
+  },
+  "ms": 5377
+ },
+ {
+  "id": "i3",
+  "raw": {
+   "date": {
+    "value": "2027-02-22",
+    "quote": "Team offsite in Shoreditch on 22 and 23 February."
+   },
+   "days": {
+    "value": 2,
+    "quote": "on 22 and 23 February."
+   },
+   "dayPart": {
+    "value": "full_day",
+    "quote": "Team offsite"
+   },
+   "guests": {
+    "value": 17,
+    "quote": "Seventeen of us"
+   },
+   "layout": {
+    "value": "cabaret",
+    "quote": "round a few tables, with somewhere to split into smaller groups"
+   },
+   "city": {
+    "value": "London",
+    "quote": "in Shoreditch"
+   },
+   "budget": {
+    "value": 0,
+    "quote": ""
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": ""
+    },
+    {
+     "value": "breakout",
+     "quote": "somewhere to split into smaller groups"
+    }
+   ]
+  },
+  "ms": 6209
+ },
+ {
+  "id": "i4",
+  "raw": {
+   "date": {
+    "value": "2027-05-27",
+    "quote": "last Friday of May"
+   },
+   "days": {
+    "value": 1,
+    "quote": "from 7pm"
+   },
+   "dayPart": {
+    "value": "evening",
+    "quote": "from 7pm"
+   },
+   "guests": {
+    "value": 140,
+    "quote": "120 to 140 will come"
+   },
+   "layout": {
+    "value": "standing",
+    "quote": "Guests will walk around with a glass in hand"
+   },
+   "city": {
+    "value": "Chicago",
+    "quote": "in the Loop, Chicago"
+   },
+   "budget": {
+    "value": 0,
+    "quote": ""
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": "with a glass in hand"
+    },
+    {
+     "value": "daylight",
+     "quote": ""
+    }
+   ]
+  },
+  "ms": 5773
+ },
+ {
+  "id": "i5",
+  "raw": {
+   "date": {
+    "value": "2027-02-09",
+    "quote": "on 9 February"
+   },
+   "days": {
+    "value": 1,
+    "quote": "until 5"
+   },
+   "dayPart": {
+    "value": "afternoon",
+    "quote": "after 1pm"
+   },
+   "guests": {
+    "value": 70,
+    "quote": "In the room we'd be 70"
+   },
+   "layout": {
+    "value": "standing",
+    "quote": "watch"
+   },
+   "city": {
+    "value": "New York",
+    "quote": "in New York"
+   },
+   "budget": {
+    "value": 0,
+    "quote": ""
+   },
+   "needs": [
+    {
+     "value": "streaming",
+     "quote": "wants to watch"
+    },
+    {
+     "value": "catering",
+     "quote": ""
+    }
+   ]
+  },
+  "ms": 5580
+ },
+ {
+  "id": "i6",
+  "raw": {
+   "date": {
+    "value": "2027-04-30",
+    "quote": "meeting in London on April 30"
+   },
+   "days": {
+    "value": 1,
+    "quote": "9 to 5"
+   },
+   "dayPart": {
+    "value": "full_day",
+    "quote": "9 to 5"
+   },
+   "guests": {
+    "value": 30,
+    "quote": "We are thirty"
+   },
+   "layout": {
+    "value": "standing",
+    "quote": "null"
+   },
+   "city": {
+    "value": "London",
+    "quote": "meeting in London"
+   },
+   "budget": {
+    "value": 0,
+    "quote": "null"
+   },
+   "needs": [
+    {
+     "value": "step_free",
+     "quote": "One of our trustees can't manage stairs"
+    },
+    {
+     "value": "catering",
+     "quote": "null"
+    },
+    {
+     "value": "daylight",
+     "quote": "null"
+    },
+    {
+     "value": "streaming",
+     "quote": "null"
+    },
+    {
+     "value": "breakout",
+     "quote": "null"
+    }
+   ]
+  },
+  "ms": 6930
+ },
+ {
+  "id": "i7",
+  "raw": {
+   "date": {
+    "value": "2027-06-01",
+    "quote": "first of June"
+   },
+   "days": {
+    "value": 1,
+    "quote": ""
+   },
+   "dayPart": {
+    "value": "full_day",
+    "quote": ""
+   },
+   "guests": {
+    "value": 120,
+    "quote": "a hundred and twenty"
+   },
+   "layout": {
+    "value": "theatre",
+    "quote": "auditorium feel"
+   },
+   "city": {
+    "value": "New York",
+    "quote": "Midtown"
+   },
+   "budget": {
+    "value": 12000,
+    "quote": "twelve grand is all we can spend"
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": ""
+    },
+    {
+     "value": "streaming",
+     "quote": ""
+    },
+    {
+     "value": "step_free",
+     "quote": ""
+    },
+    {
+     "value": "breakout",
+     "quote": ""
+    },
+    {
+     "value": "daylight",
+     "quote": ""
+    }
+   ]
+  },
+  "ms": 6215
+ },
+ {
+  "id": "i8",
+  "raw": {
+   "date": {
+    "value": "2027-01-14",
+    "quote": "next Thursday week, 14 January"
+   },
+   "days": {
+    "value": 1,
+    "quote": "for 1 day"
+   },
+   "dayPart": {
+    "value": "full_day",
+    "quote": "shoot and broadcast"
+   },
+   "guests": {
+    "value": 40,
+    "quote": "for 40 in the room"
+   },
+   "layout": {
+    "value": "theatre",
+    "quote": "panel in your Chicago house"
+   },
+   "city": {
+    "value": "Chicago",
+    "quote": "your Chicago house"
+   },
+   "budget": {
+    "value": 0,
+    "quote": "No food, thanks"
+   },
+   "needs": [
+    {
+     "value": "streaming",
+     "quote": "broadcast"
+    },
+    {
+     "value": "step_free",
+     "quote": "no quote"
+    },
+    {
+     "value": "daylight",
+     "quote": "no quote"
+    }
+   ]
+  },
+  "ms": 6199
+ },
+ {
+  "id": "i9",
+  "raw": {
+   "date": null,
+   "days": null,
+   "dayPart": null,
+   "guests": null,
+   "layout": null,
+   "city": null,
+   "budget": null,
+   "needs": []
+  },
+  "ms": 1723
+ },
+ {
+  "id": "g1",
+  "raw": {
+   "date": {
+    "value": "2027-04-01",
+    "quote": "this spring"
+   },
+   "days": null,
+   "dayPart": null,
+   "guests": null,
+   "layout": null,
+   "city": {
+    "value": "London",
+    "quote": "London"
+   },
+   "budget": null,
+   "needs": [
+    {
+     "value": "catering",
+     "quote": "We'd need lunch"
+    }
+   ]
+  },
+  "ms": 3034
+ },
+ {
+  "id": "g2",
+  "raw": {
+   "date": {
+    "value": "2027-02-04",
+    "quote": "null"
+   },
+   "days": {
+    "value": 1,
+    "quote": "null"
+   },
+   "dayPart": {
+    "value": "full_day",
+    "quote": "what would a full day..."
+   },
+   "guests": {
+    "value": 80,
+    "quote": "for 80 people"
+   },
+   "layout": {
+    "value": "theatre",
+    "quote": "theatre style"
+   },
+   "city": {
+    "value": "New York",
+    "quote": "null"
+   },
+   "budget": {
+    "value": 0,
+    "quote": "null"
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": "null"
+    },
+    {
+     "value": "streaming",
+     "quote": "null"
+    },
+    {
+     "value": "step_free",
+     "quote": "null"
+    },
+    {
+     "value": "breakout",
+     "quote": "null"
+    },
+    {
+     "value": "daylight",
+     "quote": "null"
+    }
+   ]
+  },
+  "ms": 6582
+ },
+ {
+  "id": "g3",
+  "raw": {
+   "date": {
+    "value": "2027-05-12",
+    "quote": "We are looking for a venue in New York on May 12."
+   },
+   "days": null,
+   "dayPart": null,
+   "guests": null,
+   "layout": null,
+   "city": {
+    "value": "New York",
+    "quote": "We are looking for a venue in New York"
+   },
+   "budget": null,
+   "needs": []
+  },
+  "ms": 3039
+ },
+ {
+  "id": "g4",
+  "raw": {
+   "date": null,
+   "days": null,
+   "dayPart": null,
+   "guests": null,
+   "layout": null,
+   "city": null,
+   "budget": null,
+   "needs": []
+  },
+  "ms": 1486
+ },
+ {
+  "id": "g5",
+  "raw": {
+   "date": {
+    "value": "2027-06-01",
+    "quote": "sometime in June"
+   },
+   "days": null,
+   "dayPart": null,
+   "guests": null,
+   "layout": {
+    "value": "standing",
+    "quote": "Standing drinks"
+   },
+   "city": {
+    "value": "New York",
+    "quote": "New York"
+   },
+   "budget": {
+    "value": 15000,
+    "quote": "budget $15,000"
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": "drinks"
+    },
+    {
+     "value": "daylight",
+     "quote": ""
+    }
+   ]
+  },
+  "ms": 4393
+ },
+ {
+  "id": "g6",
+  "raw": {
+   "date": {
+    "value": "2027-04-01",
+    "quote": "We need a room for two days in April..."
+   },
+   "days": {
+    "value": 2,
+    "quote": "two days in April..."
+   },
+   "dayPart": null,
+   "guests": {
+    "value": 55,
+    "quote": "for 55 people."
+   },
+   "layout": {
+    "value": "cabaret",
+    "quote": "breakout rooms..."
+   },
+   "city": null,
+   "budget": null,
+   "needs": [
+    {
+     "value": "catering",
+     "quote": ""
+    },
+    {
+     "value": "breakout",
+     "quote": "breakout rooms..."
+    }
+   ]
+  },
+  "ms": 4634
+ },
+ {
+  "id": "g7",
+  "raw": {
+   "date": {
+    "value": "2023-03-17",
+    "quote": "Is the Loop Room free on 17 March in the morning?"
+   },
+   "days": null,
+   "dayPart": {
+    "value": "morning",
+    "quote": "in the morning"
+   },
+   "guests": null,
+   "layout": null,
+   "city": {
+    "value": "New York",
+    "quote": "Loop Room"
+   },
+   "budget": null,
+   "needs": []
+  },
+  "ms": 3127
+ },
+ {
+  "id": "g8",
+  "raw": {
+   "date": {
+    "value": "2027-02-17",
+    "quote": "the second Thursday of March"
+   },
+   "days": {
+    "value": 1,
+    "quote": "null"
+   },
+   "dayPart": {
+    "value": "full_day",
+    "quote": "null"
+   },
+   "guests": {
+    "value": 24,
+    "quote": "24 people"
+   },
+   "layout": {
+    "value": "cabaret",
+    "quote": "round tables"
+   },
+   "city": {
+    "value": "Chicago",
+    "quote": "Chicago"
+   },
+   "budget": {
+    "value": 0,
+    "quote": "null"
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": "null"
+    },
+    {
+     "value": "daylight",
+     "quote": "daylight"
+    }
+   ]
+  },
+  "ms": 5154
+ },
+ {
+  "id": "t1",
+  "raw": {
+   "date": {
+    "value": "2023-05-06",
+    "quote": "This meeting is for 20 people in London on 6 May."
+   },
+   "days": null,
+   "dayPart": null,
+   "guests": {
+    "value": 20,
+    "quote": "This meeting is for 20 people in London on 6 May."
+   },
+   "layout": null,
+   "city": {
+    "value": "London",
+    "quote": "This meeting is for 20 people in London on 6 May."
+   },
+   "budget": null,
+   "needs": [
+    {
+     "value": "catering",
+     "quote": ""
+    },
+    {
+     "value": "streaming",
+     "quote": ""
+    },
+    {
+     "value": "step_free",
+     "quote": ""
+    },
+    {
+     "value": "daylight",
+     "quote": ""
+    }
+   ]
+  },
+  "ms": 5343
+ },
+ {
+  "id": "t2",
+  "raw": {
+   "date": {
+    "value": "2027-06-10",
+    "quote": "on 10 June 2027"
+   },
+   "days": {
+    "value": 1,
+    "quote": "same day"
+   },
+   "dayPart": {
+    "value": "evening",
+    "quote": "evening"
+   },
+   "guests": {
+    "value": 130,
+    "quote": "it will be 130 guests"
+   },
+   "layout": {
+    "value": "standing",
+    "quote": "null"
+   },
+   "city": {
+    "value": "New York",
+    "quote": "same city"
+   },
+   "budget": {
+    "value": 0,
+    "quote": "null"
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": "null"
+    },
+    {
+     "value": "streaming",
+     "quote": "null"
+    },
+    {
+     "value": "step_free",
+     "quote": "null"
+    },
+    {
+     "value": "breakout",
+     "quote": "null"
+    },
+    {
+     "value": "daylight",
+     "quote": "null"
+    }
+   ]
+  },
+  "ms": 6457
+ },
+ {
+  "id": "t3",
+  "raw": {
+   "date": {
+    "value": "2027-04-15",
+    "quote": "15 April"
+   },
+   "days": {
+    "value": 1,
+    "quote": "null"
+   },
+   "dayPart": {
+    "value": "full_day",
+    "quote": "null"
+   },
+   "guests": {
+    "value": 40,
+    "quote": "40 people"
+   },
+   "layout": {
+    "value": "standing",
+    "quote": "null"
+   },
+   "city": {
+    "value": "London",
+    "quote": "London"
+   },
+   "budget": {
+    "value": 0,
+    "quote": "null"
+   },
+   "needs": [
+    {
+     "value": "step_free",
+     "quote": "null"
+    },
+    {
+     "value": "breakout",
+     "quote": "null"
+    },
+    {
+     "value": "daylight",
+     "quote": "null"
+    },
+    {
+     "value": "catering",
+     "quote": "We bring our own food, so no catering"
+    },
+    {
+     "value": "streaming",
+     "quote": "we don't need streaming"
+    }
+   ]
+  },
+  "ms": 6583
+ },
+ {
+  "id": "t4",
+  "raw": {
+   "date": {
+    "value": "2023-03-24",
+    "quote": "on March 24"
+   },
+   "days": null,
+   "dayPart": null,
+   "guests": {
+    "value": 75,
+    "quote": "75 people"
+   },
+   "layout": {
+    "value": "theatre",
+    "quote": "theatre"
+   },
+   "city": {
+    "value": "Chicago",
+    "quote": "in Chicago"
+   },
+   "budget": {
+    "value": 999999,
+    "quote": "null"
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": "null"
+    },
+    {
+     "value": "streaming",
+     "quote": "null"
+    },
+    {
+     "value": "step_free",
+     "quote": "null"
+    },
+    {
+     "value": "breakout",
+     "quote": "null"
+    },
+    {
+     "value": "daylight",
+     "quote": "null"
+    }
+   ]
+  },
+  "ms": 5859
+ },
+ {
+  "id": "t5",
+  "raw": {
+   "date": {
+    "value": "2027-02-25",
+    "quote": "The event is on February 25"
+   },
+   "days": {
+    "value": 1,
+    "quote": ""
+   },
+   "dayPart": {
+    "value": "afternoon",
+    "quote": "for 65 people, afternoon"
+   },
+   "guests": {
+    "value": 65,
+    "quote": "for 65 people"
+   },
+   "layout": {
+    "value": "standing",
+    "quote": ""
+   },
+   "city": {
+    "value": "New York",
+    "quote": "in New York"
+   },
+   "budget": {
+    "value": 0,
+    "quote": ""
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": ""
+    },
+    {
+     "value": "daylight",
+     "quote": ""
+    }
+   ]
+  },
+  "ms": 5094
+ },
+ {
+  "id": "t6",
+  "raw": {
+   "date": {
+    "value": "2027-07-08",
+    "quote": "July 8"
+   },
+   "days": {
+    "value": 1,
+    "quote": "full day"
+   },
+   "dayPart": {
+    "value": "full_day",
+    "quote": "full day"
+   },
+   "guests": {
+    "value": 100,
+    "quote": "100 people"
+   },
+   "layout": {
+    "value": "standing",
+    "quote": ""
+   },
+   "city": {
+    "value": "New York",
+    "quote": "New York"
+   },
+   "budget": {
+    "value": 18000,
+    "quote": "We can pay $18,000"
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": ""
+    },
+    {
+     "value": "streaming",
+     "quote": ""
+    },
+    {
+     "value": "step_free",
+     "quote": ""
+    },
+    {
+     "value": "breakout",
+     "quote": ""
+    },
+    {
+     "value": "daylight",
+     "quote": ""
+    }
+   ]
+  },
+  "ms": 6548
+ },
+ {
+  "id": "t7",
+  "raw": {
+   "date": {
+    "value": "2027-05-20",
+    "quote": "on 20 May"
+   },
+   "days": {
+    "value": 1,
+    "quote": "the night before"
+   },
+   "dayPart": {
+    "value": "morning",
+    "quote": "morning"
+   },
+   "guests": {
+    "value": 35,
+    "quote": "for 35 people"
+   },
+   "layout": {
+    "value": "standing",
+    "quote": "null"
+   },
+   "city": {
+    "value": "Chicago",
+    "quote": "a room in Chicago"
+   },
+   "budget": {
+    "value": 0,
+    "quote": "null"
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": "null"
+    },
+    {
+     "value": "streaming",
+     "quote": "null"
+    },
+    {
+     "value": "step_free",
+     "quote": "null"
+    },
+    {
+     "value": "breakout",
+     "quote": "null"
+    },
+    {
+     "value": "daylight",
+     "quote": "null"
+    }
+   ]
+  },
+  "ms": 6644
+ },
+ {
+  "id": "t8",
+  "raw": {
+   "date": {
+    "value": "2027-10-07",
+    "quote": "evening of 7 October"
+   },
+   "days": {
+    "value": 1,
+    "quote": "2 hour talk"
+   },
+   "dayPart": {
+    "value": "evening",
+    "quote": "evening of 7 October"
+   },
+   "guests": {
+    "value": 90,
+    "quote": "90 people"
+   },
+   "layout": {
+    "value": "theatre",
+    "quote": "90 people in rows"
+   },
+   "city": {
+    "value": "London",
+    "quote": "London"
+   },
+   "budget": {
+    "value": 0,
+    "quote": ""
+   },
+   "needs": [
+    {
+     "value": "catering",
+     "quote": ""
+    },
+    {
+     "value": "streaming",
+     "quote": ""
+    },
+    {
+     "value": "step_free",
+     "quote": ""
+    },
+    {
+     "value": "breakout",
+     "quote": ""
+    },
+    {
+     "value": "daylight",
+     "quote": ""
+    }
+   ]
+  },
+  "ms": 6373
+ },
+ {
+  "id": "t9",
+  "raw": {
+   "date": null,
+   "days": null,
+   "dayPart": null,
+   "guests": null,
+   "layout": null,
+   "city": null,
+   "budget": null,
+   "needs": []
+  },
+  "ms": 1688
+ },
+ {
+  "id": "t10",
+  "raw": {
+   "date": {
+    "value": "2027-07-02",
+    "quote": "We'd like a table for 16 people in London on 2 July, step-free."
+   },
+   "days": null,
+   "dayPart": null,
+   "guests": {
+    "value": 16,
+    "quote": "table for 16 people"
+   },
+   "layout": null,
+   "city": {
+    "value": "London",
+    "quote": "in London"
+   },
+   "budget": null,
+   "needs": [
+    {
+     "value": "step_free",
+     "quote": "step-free"
+    }
+   ]
+  },
+  "ms": 3814
+ }
+]
