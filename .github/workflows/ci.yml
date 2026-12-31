@@ -58,6 +58,8 @@ jobs:
       - run: terraform -chdir=infra test
       - name: The whole thing in containers
         run: |
-          docker compose up --build --wait --wait-timeout 240 app clock
+          docker compose up --build --wait --wait-timeout 240 app
+          docker compose up --detach clock
           curl --fail --silent http://127.0.0.1:3700/api/readyz | tee ready.json
           grep -q '"database":"server"' ready.json
+          sleep 5 && docker compose ps --status running --services | grep -qx clock
