@@ -13,7 +13,7 @@ import { SignIn } from "../../../ui/sign-in.tsx";
 import { day, moment } from "../../../ui/words.ts";
 import { anySession } from "../../session.ts";
 
-export const metadata: Metadata = { title: "Your enquiry" };
+export const metadata: Metadata = { title: "Your enquiry", robots: { index: false } };
 
 export default async function ClientEnquiry({ params }: { params: Promise<{ id: string }> }) {
   const { workspace, person } = await anySession();

@@ -5,7 +5,7 @@ import { DeskNav } from "../../ui/desk-nav.tsx";
 import { SignIn } from "../../ui/sign-in.tsx";
 import { teamSession } from "../session.ts";
 
-export const metadata: Metadata = { title: "Team desk" };
+export const metadata: Metadata = { title: "Team desk", robots: { index: false } };
 
 export default async function Desk({ children }: { children: React.ReactNode }) {
   const { person, workspace } = await teamSession();
